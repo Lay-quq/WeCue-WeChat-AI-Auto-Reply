@@ -38,6 +38,12 @@
 
 ---
 
+## 产品宣传片
+
+[▶ 观看 WeCue 首支宣传片](https://wecue.top/assets/media/wecue-product-film.mp4)
+
+---
+
 ## 一句话了解 WeCue
 
 **WeCue 是一款帮你自动回复微信消息的 AI 桌面软件（支持 macOS Apple Silicon 与 Windows）。**
