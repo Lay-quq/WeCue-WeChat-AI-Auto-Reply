@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 WeCue 官方主站
+    url: https://wecue.top
+    about: 了解 WeCue 微信 AI 自动回复产品详情与最新公告
+  - name: ⬇️ WeCue 下载站
+    url: https://wecue.top/download/
+    about: 下载 Mac / Windows 版 WeCue 与配套官方原版微信
+  - name: 💬 Telegram 官方交流群（@wecueapp）
+    url: https://t.me/wecueapp
+    about: 快速交流使用技巧、反馈问题与获取实时支持
+  - name: 📢 Telegram 官方通知频道（@WeChatAuto_Official）
+    url: https://t.me/WeChatAuto_Official
+    about: 订阅版本更新日志与官方公告

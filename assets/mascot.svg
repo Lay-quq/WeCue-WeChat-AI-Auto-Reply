@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <defs>
+    <radialGradient id="cue-blue" cx="38%" cy="22%" r="78%" fx="32%" fy="16%">
+      <stop offset="0%" stop-color="#44beff"/>
+      <stop offset="42%" stop-color="#0082ff"/>
+      <stop offset="85%" stop-color="#0060e6"/>
+      <stop offset="100%" stop-color="#004ac2"/>
+    </radialGradient>
+    <linearGradient id="cue-dome" x1="28" y1="4" x2="108" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cue-rim" x1="80" y1="84" x2="80" y2="119" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6dd5ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#8ae6ff" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="cue-edge" x1="80" y1="2" x2="80" y2="119" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d2f2ff" stop-opacity="0.78"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6cd4ff" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="cue-sclera" x1="0" y1="-26" x2="0" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#e2f0ff"/>
+    </linearGradient>
+    <linearGradient id="cue-sclera-abs" x1="53" y1="30" x2="53" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#e2f0ff"/>
+    </linearGradient>
+    <symbol id="body" viewBox="0 0 160 120">
+      <g class="cue-glass-body">
+        <path fill="url(#cue-blue)" d="M15 42C15 24 30 9 49 8c4 0 6-6 11-6h7c8 0 6 13 10 12 5-1 9-12 15-12h8c6 0 9 6 14 6 18 1 31 16 31 34 9 6 15 13 15 22 0 10-5 17-15 22-1 16-14 28-36 30-13 2-44 2-58 0-22-2-34-14-36-30C5 82 0 74 0 64c0-9 6-16 15-22Z"/>
+        <path fill="url(#cue-dome)" d="M22 41C22 26 35 14 52 13c3 0 6-5 10-5h5c5 0 5 10 10 9 5-1 8-9 13-9h6c5 0 7 5 12 5 15 1 25 12 25 26-26 16-70 19-111 2Z"/>
+        <path d="M31 25C38 17 48 13 57 13" stroke="#ffffff" stroke-opacity="0.62" stroke-width="2.4" stroke-linecap="round"/>
+        <path fill="url(#cue-rim)" d="M17 86c2 15 14 26 34 28 14 2 44 2 57 0 20-2 32-13 34-28-14 14-36 20-62 20-26 0-48-6-63-20Z"/>
+        <path fill="none" stroke="url(#cue-edge)" stroke-width="1.35" d="M15.8 42.3C15.8 24.8 30.5 10 49.2 9c4 0 6-5.8 10.8-5.8h7c7.4 0 5.6 12.6 10 11.7 5-1 9-11.7 15-11.7h8c5.8 0 8.8 5.8 13.8 5.8 17.6 1 30.4 15.8 30.4 33.3 8.8 5.8 14.6 12.7 14.6 21.7 0 9.6-4.8 16.5-14.6 21.4-1 15.6-13.7 27.3-35.3 29.3-13 2-43.8 2-57.8 0-21.5-2-33.3-13.7-35.3-29.3C6 81.4 1.2 73.6 1.2 64c0-8.8 5.8-15.7 14.6-21.7Z"/>
+        <ellipse cx="32" cy="83" rx="10" ry="5.2" fill="#82dcff" opacity="0.34"/>
+        <ellipse cx="128" cy="83" rx="10" ry="5.2" fill="#82dcff" opacity="0.34"/>
+      </g>
+    </symbol>
+    <symbol id="eye" viewBox="0 0 160 120">
+      <path fill="url(#cue-sclera-abs)" d="M31 56c0-16 9-26 22-26 14 0 23 11 23 26 0 16-9 26-22 26-14 0-23-10-23-26Z"/>
+    </symbol>
+    <symbol id="pupil" viewBox="0 0 160 120">
+      <ellipse cx="53.5" cy="56" rx="10.8" ry="14" fill="#091736"/>
+      <circle cx="49" cy="49" r="3.6" fill="#ffffff" opacity="0.96"/>
+      <circle cx="58" cy="62" r="1.7" fill="#ffffff" opacity="0.58"/>
+    </symbol>
+    <symbol id="wink" viewBox="0 0 160 120"><path d="m113 42-24 14 24 14" stroke="#091736" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="plane" viewBox="0 0 160 120"><path d="m12 58 130-44c4-1 6 2 4 6L99 102c-2 3-4 4-7 1L71 79 52 94c-3 2-5 1-5-3l1-18-34-9c-4-1-5-4-2-6Z" fill="url(#cue-blue)" stroke="url(#cue-edge)" stroke-width="1.2"/><path d="m47 72 82-46-59 54-18 12 6-18Z" fill="#d8f1ff"/><path d="m69 79 59-50-51 56Z" fill="#093066"/></symbol>
+    <symbol id="letter" viewBox="0 0 160 120"><rect x="17" y="23" width="126" height="79" rx="15" fill="url(#cue-blue)" stroke="url(#cue-edge)" stroke-width="1.4"/><rect x="20" y="26" width="120" height="34" rx="12" fill="url(#cue-dome)"/><path d="m26 33 49 37q5 4 11 0l49-37" stroke="#eef8ff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  </defs>
+  <use href="#body"/>
+  <use href="#eye"/>
+  <use href="#pupil"/>
+  <use href="#wink"/>
+  <path d="M148 8 L150.5 14.5 L157 17 L150.5 19.5 L148 26 L145.5 19.5 L139 17 L145.5 14.5 Z" fill="#07c160"/>
+  <path d="M13 5 L14.8 9.2 L19 11 L14.8 12.8 L13 17 L11.2 12.8 L7 11 L11.2 9.2 Z" fill="#2997ff"/>
+</svg>
